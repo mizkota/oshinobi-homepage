@@ -6,9 +6,9 @@ const { lesson, id } = Astro.props;
 const copy = lessonConsultations[lesson];
 const steps = lesson === 'group'
   ? [
-      ['希望を送る', '希望の曜日・時間帯と経験を伝える'],
-      ['受付について確認', '会員枠のキャンセル待ちを相談'],
-      ['入会について相談', '空き状況に応じて日程・条件を確認'],
+      ['希望を送る', '希望クラスとテニス経験を伝える'],
+      ['空き状況を確認', '参加できる日程やレベルを相談する'],
+      ['日程を決める', '入会時期や体験日を調整する'],
     ]
   : [
       ['希望を送る', 'LINEで経験・日時・目的を伝える'],
@@ -29,7 +29,7 @@ const steps = lesson === 'group'
     </a>
     <p class="consultation-hint">LINEで友だち追加後トークにご希望を送ってください</p>
     <details class="consultation-example">
-      <summary>何を書けばいい？ 相談文の例を見る</summary>
+      <summary>{lesson === 'group' ? '金曜①の相談文の例を見る' : '何を書けばいい？ 相談文の例を見る'}</summary>
       <label for={`${id}-message`}>例文をコピーしLINEのトークで空欄を埋めてください</label>
       <textarea id={`${id}-message`} rows={lesson === 'group' ? 6 : 8} readonly data-consultation-message>{copy.message}</textarea>
       <button type="button" class="consultation-copy" data-copy-message hidden>相談文をコピー</button>

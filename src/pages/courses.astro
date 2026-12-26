@@ -12,7 +12,7 @@ const courses = [
 ];
 ---
 
-<Layout showFooterCta={false} contactLabel="会員キャンセル待ち" contactUrl="#group-consultation" title="コース・料金システム" description="御忍庭球塾のコース・料金案内グループ会員はキャンセル待ち受付中時間割や継続料金を確認して希望の曜日・時間帯をLINEでお知らせください">
+<Layout showFooterCta={false} contactLabel="金曜①の入会相談" contactUrl="#group-consultation" title="コース・料金システム" description="御忍庭球塾の時間割と料金。金曜①（19:30〜21:00）のCDクラスでレギュラー会員を募集中です。ほかのクラスはキャンセル待ちを受け付けています。">
 
   <Fragment slot="head">
     <!-- 構造化データ: Service -->
@@ -112,9 +112,10 @@ const courses = [
       </div>
 
       <div class="bg-accent/10 ring-1 ring-accent/30 rounded-2xl p-8 mb-8 text-center">
-        <p class="text-xl font-bold text-primary mb-2">グループ会員のキャンセル待ち受付中</p>
-        <p class="text-text-light">レギュラー会員枠は現在満員です入会をご希望の方は希望の曜日・時間帯とテニス経験をLINEでお知らせください</p>
-        <a href="#group-consultation" class="inline-block mt-4 underline underline-offset-4 font-bold text-primary">会員キャンセル待ちの相談へ →</a>
+        <p class="text-[clamp(17px,5.4vw,20px)] font-bold text-primary mb-2">金曜① レギュラー会員募集中</p>
+        <p class="font-bold text-primary"><span class="inline-block">19:30〜21:00</span>　<span class="inline-block">CDクラス（初中級〜中級）</span></p>
+        <p class="text-text-light mt-2 text-sm">金曜①以外はキャンセル待ちです。</p>
+        <a href="#group-consultation" class="inline-block mt-4 underline underline-offset-4 font-bold text-primary">金曜①の入会・体験相談へ →</a>
       </div>
       <!-- 定員説明 -->
       <div class="bg-white rounded-2xl p-6 md:p-8 ring-1 ring-line shadow-sm mb-8">
@@ -141,7 +142,7 @@ const courses = [
               {courses.map((c, i) => (
                 <tr class={`${i % 2 === 0 ? 'bg-white' : 'bg-bg'} hover:bg-accent/5 transition duration-300`}>
                   <th scope="row" class="px-6 py-4 font-bold text-left">{c.day}</th>
-                  <td class="px-6 py-4">{c.level1}クラス</td>
+                  <td class="px-6 py-4">{c.level1}クラス{c.day === '金曜' && <a href="#group-consultation" class="opening-link" aria-label="金曜①のCDクラス募集中、入会・体験相談へ">募集中</a>}</td>
                   <td class="px-6 py-4">{c.level2}クラス</td>
                 </tr>
               ))}
@@ -259,6 +260,8 @@ const courses = [
 </Layout>
 
 <style>
+  .opening-link{display:inline-block;margin:3px 0 3px 6px;padding:3px 9px;border-radius:4px;background:#e7f5b7;color:#25420e;font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+  @media(max-width:600px){.opening-link{display:block;width:fit-content;margin:5px 0 0}}
   #group-schedule{scroll-margin-top:90px}.lesson-timetable{table-layout:fixed}.lesson-timetable th:first-child{width:20%;white-space:nowrap}.schedule-time{display:inline-block;white-space:nowrap}.group-information .flex.justify-between{flex-wrap:wrap;gap:8px 14px}
   @media(max-width:600px){.lesson-timetable th,.lesson-timetable td{padding:16px 10px;font-size:13px}.lesson-timetable th:first-child{width:18%}.schedule-time{font-size:11px}.group-information .p-8{padding:24px 20px}}
 </style>

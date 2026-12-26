@@ -8,16 +8,15 @@ const base = import.meta.env.BASE_URL;
   <div class="wrap">
     <div class="section-top"><div><p class="section-label">01 / FIND YOUR LESSON</p><h2 id="choose-lesson-title">どんな練習が<br class="mobile-break" />したいですか？</h2></div><p>仲間と続ける自分の課題に向き合う<br />目的に合わせてレッスンを選べます</p></div>
     <div class="lesson-switch" role="group" aria-label="レッスンを選ぶ" data-lesson-switch hidden>
-      <button type="button" data-lesson-choice="group" aria-pressed="true" aria-controls="group-lesson-panel"><span class="choice-number">01</span><span><strong>仲間と続けたい</strong><small>グループ・会員キャンセル待ち</small></span><span class="choice-mark" aria-hidden="true">↓</span></button>
+      <button type="button" data-lesson-choice="group" aria-pressed="true" aria-controls="group-lesson-panel"><span class="choice-number">01</span><span><strong>仲間と続けたい</strong><small>グループ・金曜①募集中</small></span><span class="choice-mark" aria-hidden="true">↓</span></button>
       <button type="button" data-lesson-choice="private" aria-pressed="false" aria-controls="private-lesson-panel"><span class="choice-number">02</span><span><strong>自分の課題に集中したい</strong><small>プライベートレッスン</small></span><span class="choice-mark" aria-hidden="true">↓</span></button>
     </div>
     <div class="selection-announcement" aria-live="polite" data-selection-status></div>
     <article id="group-lesson-panel" class="lesson-panel" data-lesson-panel="group" aria-labelledby="group-panel-title">
-      <div class="lesson-overview"><div><p class="lesson-type">GROUP LESSON</p><h3 id="group-panel-title">定期的に仲間と練習する</h3><p>レギュラー6名の少人数レッスンコーチが一人ひとりのプレーを見ながらその場でアドバイスします</p></div><div class="lesson-price membership-status"><span>グループ会員をご希望の方へ</span><strong class="quote-price">キャンセル待ち<br />受付中</strong><span>レギュラー会員枠は現在満員です</span></div></div>
+      <div class="lesson-overview"><div><p class="lesson-type">GROUP LESSON</p><h3 id="group-panel-title">定期的に仲間と練習する</h3><p>レギュラー定員6名の少人数レッスンです。コーチが一人ひとりのプレーを見ながら、その場でアドバイスします。</p></div><div class="lesson-price membership-status"><span>レギュラー会員募集中</span><strong class="quote-price">金曜① 19:30〜21:00</strong><span>CDクラス（初中級〜中級）</span></div></div>
       <dl class="lesson-conditions"><div><dt>人数</dt><dd>レギュラー6名<br /><small>振替を含む場合は最大7名</small></dd></div><div><dt>会場</dt><dd>PLACE OF SPORTS NEO<br /><small>札幌市白石区・インドアコート</small></dd></div><div><dt>クラス選び</dt><dd>経験・練習したい内容から相談<br /><a href={`${base}courses#group-schedule`}>時間割・継続料金を見る →</a></dd></div></dl>
-      <p class="lesson-availability"><strong>入会をご希望の方はまずキャンセル待ちへ</strong> 希望の曜日・時間帯とテニス経験をLINEでお知らせください</p>
       <LessonConsultation lesson="group" id="group-consultation" />
-      <details class="group-trial"><summary>初回体験について</summary><p>初回体験は1回3,000円（税込）です体験の受講可否・日程はLINEでご確認ください</p></details>
+      <details class="group-trial"><summary>初回体験について</summary><p>初回体験は1回3,000円（税込）です。参加できる日程は公式LINEでご確認ください。</p></details>
     </article>
     <article id="private-lesson-panel" class="lesson-panel" data-lesson-panel="private" aria-labelledby="private-panel-title">
       <div class="lesson-overview"><div><p class="lesson-type">PRIVATE LESSON</p><h3 id="private-panel-title">練習したいことにじっくり</h3><p>一人でも仲間と一緒でもレベルや目標に合わせて取り組みたい課題と練習内容を相談できます</p></div><div class="lesson-price"><span>プライベートレッスン</span><strong class="quote-price">個別お見積もり</strong><span>時間・人数・内容に応じてご案内</span></div></div>
@@ -79,4 +78,6 @@ const base = import.meta.env.BASE_URL;
   @media(max-width:800px){.lesson-switch{gap:10px;margin-bottom:20px}.lesson-switch button{padding:16px 14px;gap:0;align-items:flex-start;min-height:112px}.choice-number,.choice-mark{display:none}.lesson-switch strong{font-size:16px;line-height:1.7}.lesson-switch small{font-size:12px;line-height:1.6}.lesson-panel{padding:24px 20px;margin-top:20px}.lesson-overview{grid-template-columns:1fr;gap:22px}.lesson-overview h3{font-size:23px}.lesson-price{border-left:0;border-top:1px solid #d8e1e6;padding:18px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 14px}.lesson-price>span:first-child{flex-basis:100%}.lesson-price>strong{font-size:36px}.lesson-price .quote-price{font-size:25px;margin:0}.lesson-conditions{grid-template-columns:1fr;gap:18px;padding:20px 0}.lesson-conditions>div{display:grid;grid-template-columns:68px 1fr;gap:10px}.lesson-conditions dt{margin:3px 0 0}.lesson-conditions dd{min-width:0}.lesson-other{flex-direction:column;gap:20px}.lesson-other .lesson-english{padding-top:20px;border-top:1px solid #c9d5dc}.lesson-availability{margin-bottom:26px!important}}
   @media(max-width:359px){.lesson-panel{padding:20px 16px}.lesson-switch strong{font-size:15px}.lesson-switch button{padding:14px 11px}.lesson-conditions>div{grid-template-columns:1fr;gap:3px}}
   @media(max-width:800px){.lesson-price.membership-status{padding:18px 20px;display:block;border-top:0;border-left:3px solid #79932e}.membership-status .quote-price{margin:8px 0;font-size:25px}}
+  .lesson-price.membership-status .quote-price{font-size:clamp(18px,2.1vw,25px);line-height:1.4;white-space:nowrap}
+  .lesson-price.membership-status>span{color:#344923;font-size:14px;font-weight:600}
 </style>
