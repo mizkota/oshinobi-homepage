@@ -19,6 +19,12 @@ import Layout from '../layouts/Layout.astro';
       <!-- 改定お知らせ -->
       <div class="bg-bg ring-1 ring-line border-l-4 border-l-accent rounded-r-2xl p-6 md:p-8 mb-12">
         <h2 class="font-bold mb-3">規約改定のお知らせ</h2>
+        <p class="font-bold mb-2 flex flex-wrap" style="column-gap: 0.75rem"><span>第6条（会費）</span><span>2027年1月分から</span></p>
+        <p class="text-text-light leading-relaxed mb-4">
+          月会費は2027年1月分から4月分までが<span class="font-bold" style="white-space: nowrap">14,000円</span>、5月分から10月分までが<span class="font-bold" style="white-space: nowrap">13,000円</span>です。以降も冬季・夏季の料金を適用します。金額はすべて税込です。
+        </p>
+        <a href="#membership-fees" class="font-bold text-primary underline underline-offset-4">第6条の月会費を確認する</a>
+        <hr class="border-line" style="margin-block: 1.5rem" />
         <p class="text-text-light text-sm leading-relaxed mb-3">
           2026年7月4日より、以下の条項を改定いたしました。
         </p>
@@ -82,10 +88,23 @@ import Layout from '../layouts/Layout.astro';
           </p>
         </div>
 
-        <div class="mb-8">
+        <div id="membership-fees" class="mb-8" style="scroll-margin-top: 6rem">
           <h4 class="font-bold mb-2">（会費）</h4>
           <p class="text-text-light leading-relaxed mb-3">
-            <span class="font-bold text-text">第６条</span>　会費は５月から10月は12,000円、11月から４月は13,000円とする。
+            <span class="font-bold text-text" style="margin-right: 0.5rem">第６条</span>2027年1月分からの月会費は、対象月に応じて次のとおりとする。
+          </p>
+          <dl class="text-text-light mb-3 divide-y divide-line border-line" style="border-block-width: 1px">
+            <div class="flex flex-wrap justify-between gap-y-1 py-3" style="column-gap: 0.75rem">
+              <dt>冬季（11月〜翌年4月）</dt>
+              <dd class="font-bold text-text">月額14,000円（税込）</dd>
+            </div>
+            <div class="flex flex-wrap justify-between gap-y-1 py-3" style="column-gap: 0.75rem">
+              <dt>夏季（5月〜10月）</dt>
+              <dd class="font-bold text-text">月額13,000円（税込）</dd>
+            </div>
+          </dl>
+          <p class="text-text-light leading-relaxed mb-3">
+            2026年11月分および12月分は、従来どおり月額<span style="white-space: nowrap">13,000円（税込）</span>とする。
           </p>
           <div class="pl-6 space-y-2 text-text-light">
             <p>２　納入日は毎月月初のレッスン日とする。</p>
@@ -213,6 +232,7 @@ import Layout from '../layouts/Layout.astro';
 
         <!-- 署名 -->
         <div class="mt-12 pt-8 border-t border-line text-right text-text-light text-sm">
+          <p>第6条の改定は2027年1月分から適用</p>
           <p>第9条改定日：2026年11月1日</p>
           <p>代表：水上皓太</p>
         </div>
