@@ -101,7 +101,7 @@ const base = import.meta.env.BASE_URL;
 
     <section class="updates wrap">
       <div class="section-top"><div><p class="section-label">INFORMATION</p><h2>塾からのお知らせ</h2></div><a class="line-link" href={`${base}blog`}>一覧へ <TennisIcon name="arrow" /></a></div>
-      <div class="update-list">{posts.slice(0,3).map(post => <a href={`${base}blog/${post.slug}/`}><time>{post.date}</time><span class="update-category">{post.category}</span><span class="update-title">{post.title}</span><TennisIcon name="arrow" /></a>)}</div>
+      <div class="update-list">{posts.slice(0,3).map(post => <a href={`${base}blog/${post.slug}/`}><time>{post.date}</time><span class="update-category">{post.category}</span><span class="update-title" style={post.slug === 'babolat-products-2027' ? 'display:flex;align-items:center;gap:16px' : undefined}>{post.slug === 'babolat-products-2027' && <img src={`${base}images/blog/${post.image}`} alt="Babolat製品 購入のご相談" width="1280" height="720" loading="lazy" style="width:120px;height:auto;flex-shrink:0" />}<span>{post.title}</span></span><TennisIcon name="arrow" /></a>)}</div>
       <a class="string-service string-service-photo" href={`${base}gut24`}><img src={`${base}images/gut24/hands.png`} alt="ガット張替の手元" width="1223" height="1286" loading="lazy" /><div><span>RACKET STRINGING</span><h3>ガット張替も御忍で</h3><p>OSHINOBI GUT 24 / 24時間受付</p></div><TennisIcon name="arrow" /></a>
     </section>
     <Reviews category="lesson" lang="ja" bg="bg-white" />

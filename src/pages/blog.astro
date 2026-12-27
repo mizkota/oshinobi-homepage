@@ -21,7 +21,7 @@ const base = import.meta.env.BASE_URL;
           <a href={`${base}blog/${post.slug}/`} class="group block bg-white rounded-2xl ring-1 ring-line shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden">
             <article class="flex flex-col sm:flex-row">
               {post.image && (
-                <div class="sm:w-48 h-40 sm:h-auto bg-bg-dark shrink-0 overflow-hidden">
+                <div class={post.slug === 'babolat-products-2027' ? "sm:w-64 aspect-video bg-bg-dark shrink-0 overflow-hidden self-start w-full" : "sm:w-48 h-40 sm:h-auto bg-bg-dark shrink-0 overflow-hidden"}>
                   <img src={`${base}images/blog/${post.image}`} alt={post.title} class="w-full h-full object-cover group-hover:scale-105 transition duration-700" />
                 </div>
               )}
