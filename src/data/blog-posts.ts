@@ -11,12 +11,12 @@ export interface BlogPost {
 export const posts: BlogPost[] = [
   {
     slug: 'babolat-products-2027',
-    title: 'Babolat製品の購入に関するご案内',
+    title: 'Babolat製品をお得に購入しませんか？',
     date: '2026年12月27日',
     category: 'ご案内',
     image: 'babolat-products-2027.webp',
-    excerpt: '2027年1月より、Babolat（バボラ）との契約がスタートします。',
-    body: `<div class="space-y-6"><p>2027年1月より、Babolat（バボラ）との契約がスタートします。</p><p>ラケットやテニス用品など、Babolat製品の購入をお考えの方は、お気軽に水上までご相談ください。</p><p>※価格や在庫は商品によって異なります。</p></div>`,
+    excerpt: '契約に伴い、ラケットやテニス用品など、一部の商品を通常よりお求めやすい価格でご案内できるようになります。',
+    body: `<div class="space-y-6"><p>2027年1月より、Babolat（バボラ）との契約がスタートします！</p><p>契約に伴い、ラケットやテニス用品など、一部の商品を通常よりお求めやすい価格でご案内できるようになります。</p><p>新しいラケットの購入や買い替えをお考えの方は、ぜひ一度、水上までご連絡ください！ 気になる商品の価格や在庫を確認いたします。</p></div>`,
   },
   {
     slug: 'price-revision-2027',
